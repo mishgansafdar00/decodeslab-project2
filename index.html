@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project 2 Responsive Layout</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- ===== HEADER / NAVIGATION ===== -->
+        <header>
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <i class="fas fa-bolt"></i>
+                    DecodeLabs
+                </a>
+
+                <div class="nav-controls">
+                    <!-- Dark Mode Toggle -->
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                        <i class="fas fa-moon"></i>
+                    </button>
+
+                    <!-- Hamburger button (visible on mobile) -->
+                    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                        <span class="hamburger"></span>
+                        <span class="hamburger"></span>
+                        <span class="hamburger"></span>
+                    </button>
+                </div>
+
+                <!-- Navigation links -->
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#about"><i class="fas fa-info-circle"></i> About</a></li>
+                    <li><a href="#skills"><i class="fas fa-code"></i> Skills</a></li>
+                    <li><a href="#checklist"><i class="fas fa-check-double"></i> Checklist</a></li>
+                    <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- ===== HERO ===== -->
+        <section class="hero">
+            <div class="hero-content">
+                <span class="badge">
+                    <i class="fas fa-rocket"></i>
+                    Project 2 · Industrial Training
+                </span>
+                <h1>The Art of <br /><span class="gradient-text">Fluidity</span></h1>
+                <p>
+                    Building responsive architectures from the content out.
+                    Master CSS Media Queries, Flexbox, Grid, and fluid typography.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#checklist" class="btn btn-primary">
+                        <i class="fas fa-list-check"></i> View Checklist
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <i class="fas fa-paper-plane"></i> Get in Touch
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-icons">
+                    <div class="icon-card"><i class="fas fa-mobile-alt"></i></div>
+                    <div class="icon-card"><i class="fas fa-tablet-alt"></i></div>
+                    <div class="icon-card"><i class="fas fa-desktop"></i></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ABOUT / CONTENT IS LIKE WATER ===== -->
+        <section id="about">
+            <div class="section-header">
+                <span class="section-tag">About</span>
+                <h2>Content is Like <span class="gradient-text">Water</span></h2>
+            </div>
+            <p class="section-desc">
+                It flows, adapts, and fills the container it's placed in.
+                Our job as frontend developers is to build vessels — layouts —
+                that honor the content, not constrain it.
+            </p>
+            <div class="grid-2col">
+                <div class="card card-hover">
+                    <div class="card-icon"><i class="fas fa-water"></i></div>
+                    <h3>Mobile-First</h3>
+                    <p>Start with the smallest screen. Add layers of complexity as the viewport grows.</p>
+                </div>
+                <div class="card card-hover">
+                    <div class="card-icon"><i class="fas fa-bridge"></i></div>
+                    <h3>Breakpoints as Bridges</h3>
+                    <p>Breakpoints connect experiences, they don't fence them in. Design for continuity.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SKILLS / TECHNIQUES ===== -->
+        <section id="skills">
+            <div class="section-header">
+                <span class="section-tag">Techniques</span>
+                <h2>Core <span class="gradient-text">Skills</span></h2>
+            </div>
+            <div class="grid-3col">
+                <div class="card card-hover">
+                    <div class="card-icon"><i class="fas fa-arrows-left-right"></i></div>
+                    <h3>Flexbox</h3>
+                    <p>One-dimensional specialist. Perfect for navigation, cards, and aligning items.</p>
+                </div>
+                <div class="card card-hover">
+                    <div class="card-icon"><i class="fas fa-table-cells"></i></div>
+                    <h3>CSS Grid</h3>
+                    <p>Two-dimensional architect. Build complex layouts with rows and columns.</p>
+                </div>
+                <div class="card card-hover">
+                    <div class="card-icon"><i class="fas fa-arrows-spin"></i></div>
+                    <h3>clamp()</h3>
+                    <p>Fluid typography made easy. <code>font-size: clamp(1rem, 2.5vw, 2rem);</code></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CHECKLIST ===== -->
+        <section id="checklist">
+            <div class="section-header">
+                <span class="section-tag">Progress</span>
+                <h2>Implementation <span class="gradient-text">Checklist</span></h2>
+            </div>
+            <div class="checklist-grid">
+                <ul class="checklist">
+                    <li><i class="fas fa-check-circle"></i> <span>Meta viewport tag</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>CSS Media Queries</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Responsive Navigation (hamburger)</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Proper spacing &amp; alignment</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Fluid typography with <code>clamp()</code></span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Flexbox &amp; Grid layouts</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Mobile-first strategy</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Accessible &amp; semantic HTML</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Dark mode support</span></li>
+                </ul>
+                <div class="checklist-badge">
+                    <span>🏆</span>
+                    <h3>Ready to Earn</h3>
+                    <p>Your badge awaits!</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 100%;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT / FOOTER ===== -->
+        <footer id="contact">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <i class="fas fa-bolt"></i>
+                        DecodeLabs
+                    </a>
+                    <p class="text-muted">Greater Lucknow, India</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-contact">
+                    <h4>Get in Touch</h4>
+                    <p><i class="fas fa-phone"></i> +91 89330 06408</p>
+                    <p><i class="fas fa-envelope"></i> decodelabs.tech@gmail.com</p>
+                    <p><i class="fas fa-globe"></i> <a href="https://www.decodelabs.tech" target="_blank">www.decodelabs.tech</a></p>
+                </div>
+                <div class="footer-credits">
+                    <p class="text-muted">
+                        Built with <i class="fas fa-heart" style="color: #ff6b6b;"></i> as part of the DecodeLabs Industrial Training Program.
+                    </p>
+                    <p class="text-muted" style="margin-top: 0.5rem;">
+                        Batch 2026 · Powered by DecodeLabs
+                    </p>
+                    <p class="text-muted" style="margin-top: 0.5rem;">
+                        &copy; 2026 All rights reserved.
+                    </p>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
